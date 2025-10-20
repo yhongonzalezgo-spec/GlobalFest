@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Descubre los artistas y la programación completa de GlobalFest 2026" />
+		<title>Artistas y Programación - GlobalFest 2026</title>
+		<link rel="stylesheet" href="css/artistas.css" />
+	</head>
+	<body>
+		<!-- Header y Navegación -->
+		<header>
+			<nav class="navbar">
+				<div class="nav-container">
+					<div class="logo">
+						<h1>🌍 GlobalFest</h1>
+					</div>
+
+					<!-- Botón menú hamburguesa para móviles -->
+					<button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+						<span class="hamburger"></span>
+					</button>
+
+					<!-- Enlaces de navegación -->
+					<ul class="nav-links">
+						<li><a href="index.html" data-page="index">Inicio</a></li>
+						<li>
+							<a href="artistas.html" data-page="artistas"
+								>Artistas y Programación</a
+							>
+						</li>
+						<li>
+							<a href="viaje.html" data-page="viaje">Viaje y Logística</a>
+						</li>
+					</ul>
+				</div>
+			</nav>
+		</header>
+
+		<main>
+			<!-- Hero de Artistas -->
+			<section class="hero-artistas">
+				<div class="hero-content">
+					<h2>Artistas y Programación</h2>
+					<p>Descubre quiénes estarán en GlobalFest 2026</p>
+				</div>
+			</section>
+
+			<!-- Filtros por Categoría -->
+			<section class="filter-section">
+				<div class="container">
+					<div class="filter-buttons">
+						<button class="filter-btn active" data-category="todos">
+							Todos
+						</button>
+						<button class="filter-btn" data-category="musica">🎵 Música</button>
+						<button class="filter-btn" data-category="cine">🎬 Cine</button>
+						<button class="filter-btn" data-category="arte">🎨 Arte</button>
+					</div>
+				</div>
+			</section>
+
+			<!-- Artistas -->
+			<section class="artistas-section">
+				<div class="container">
+					<h2>Nuestros Artistas</h2>
+
+					<div class="artistas-grid">
+						<!-- Artistas de Música -->
+						<article class="artista-card" data-category="musica">
+							<div class="artista-image">
+								<img
+									src="img/artistas/artista1.jpeg"
+									alt="The Northern Lights" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Música</span>
+								<h3>The Northern Lights</h3>
+								<p>
+									Banda de rock alternativo de Noruega. Conocidos por su energía
+									en vivo y letras profundas sobre la naturaleza y la existencia
+									humana.
+								</p>
+								<p class="artista-fecha">📅 Viernes 20 de julio - 21:00h</p>
+							</div>
+						</article>
+
+						<article class="artista-card" data-category="musica">
+							<div class="artista-image">
+								<img src="img/artistas/artista2.jpeg" alt="Luna Morales" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Música</span>
+								<h3>Luna Morales</h3>
+								<p>
+									Cantante y compositora argentina que fusiona folklore
+									latinoamericano con electrónica contemporánea. Ganadora de 3
+									premios Grammy Latino.
+								</p>
+								<p class="artista-fecha">📅 Sábado 21 de julio - 20:00h</p>
+							</div>
+						</article>
+
+						<article class="artista-card" data-category="musica">
+							<div class="artista-image">
+								<img src="img/artistas/artista3.jpeg" alt="DJ Kobayashi" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Música</span>
+								<h3>DJ Kobayashi</h3>
+								<p>
+									Productor japonés de música electrónica. Pionero en la fusión
+									de sonidos tradicionales japoneses con techno y house moderno.
+								</p>
+								<p class="artista-fecha">📅 Domingo 22 de julio - 23:00h</p>
+							</div>
+						</article>
+
+						<article class="artista-card" data-category="musica">
+							<div class="artista-image">
+								<img src="img/artistas/artista4.jpeg" alt="Sahara Ensemble" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Música</span>
+								<h3>Sahara Ensemble</h3>
+								<p>
+									Grupo de world music de Mali. Mezclan instrumentos
+									tradicionales africanos con ritmos contemporáneos creando una
+									experiencia única.
+								</p>
+								<p class="artista-fecha">📅 Lunes 23 de julio - 19:30h</p>
+							</div>
+						</article>
+
+						<!-- Artistas de Cine -->
+						<article class="artista-card" data-category="cine">
+							<div class="artista-image">
+								<img src="img/artistas/director1.jpeg" alt="Sofia Andersson" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Cine</span>
+								<h3>Sofia Andersson</h3>
+								<p>
+									Directora sueca ganadora del Oso de Oro en Berlín. Presentará
+									su último documental sobre cambio climático y culturas
+									indígenas.
+								</p>
+								<p class="artista-fecha">📅 Sábado 21 de julio - 17:00h</p>
+							</div>
+						</article>
+
+						<article class="artista-card" data-category="cine">
+							<div class="artista-image">
+								<img src="img/artistas/director2.jpeg" alt="Raj Kumar" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Cine</span>
+								<h3>Raj Kumar</h3>
+								<p>
+									Cineasta indio reconocido por su narrativa visual poética.
+									Mostrará su película "Mumbai Dreams" y dirigirá un taller de
+									cinematografía.
+								</p>
+								<p class="artista-fecha">📅 Domingo 22 de julio - 16:00h</p>
+							</div>
+						</article>
+
+						<article class="artista-card" data-category="cine">
+							<div class="artista-image">
+								<img src="img/artistas/director3.jpeg" alt="Carmen Valdés" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Cine</span>
+								<h3>Carmen Valdés</h3>
+								<p>
+									Directora mexicana nominada al Oscar. Proyección especial de
+									su película "Fronteras" seguida de un coloquio con el público.
+								</p>
+								<p class="artista-fecha">📅 Martes 24 de julio - 18:00h</p>
+							</div>
+						</article>
+
+						<!-- Artistas de Arte -->
+						<article class="artista-card" data-category="arte">
+							<div class="artista-image">
+								<img src="img/artistas/artista5.jpeg" alt="Yuki Tanaka" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Arte</span>
+								<h3>Yuki Tanaka</h3>
+								<p>
+									Artista visual japonés especializado en instalaciones
+									interactivas que combinan tecnología, luz y sonido para
+									experiencias inmersivas.
+								</p>
+								<p class="artista-fecha">
+									📅 Exposición permanente - Todo el festival
+								</p>
+							</div>
+						</article>
+
+						<article class="artista-card" data-category="arte">
+							<div class="artista-image">
+								<img src="img/artistas/artista6.jpeg" alt="Isabella Rossi" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Arte</span>
+								<h3>Isabella Rossi</h3>
+								<p>
+									Escultora italiana contemporánea. Sus obras exploran la
+									relación entre el ser humano y la naturaleza usando materiales
+									reciclados.
+								</p>
+								<p class="artista-fecha">
+									📅 Exposición permanente - Todo el festival
+								</p>
+							</div>
+						</article>
+
+						<article class="artista-card" data-category="arte">
+							<div class="artista-image">
+								<img src="img/artistas/artista7.jpeg" alt="Kofi Mensah" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Arte</span>
+								<h3>Kofi Mensah</h3>
+								<p>
+									Pintor ghanés cuyo trabajo celebra la cultura africana
+									moderna. Realizará un mural en vivo durante el festival.
+								</p>
+								<p class="artista-fecha">📅 Lunes 23 de julio - 11:00h</p>
+							</div>
+						</article>
+
+						<article class="artista-card" data-category="arte">
+							<div class="artista-image">
+								<img src="img/artistas/artista8.jpeg" alt="Ana Silva" />
+							</div>
+							<div class="artista-info">
+								<span class="artista-category">Arte</span>
+								<h3>Ana Silva</h3>
+								<p>
+									Artista digital brasileña pionera en NFTs y arte generativo.
+									Presentará su colección "Digital Rainforest" en realidad
+									aumentada.
+								</p>
+								<p class="artista-fecha">📅 Miércoles 25 de julio - 15:00h</p>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<!-- Programación por Días -->
+			<section class="programacion-section">
+				<div class="container">
+					<h2>Programación Completa</h2>
+
+					<div class="programacion-dias">
+						<!-- Día 1 -->
+						<article class="dia-programacion">
+							<h3>📅 Viernes 20 de Julio</h3>
+							<div class="eventos-dia">
+								<div class="evento-item">
+									<span class="evento-hora">18:00</span>
+									<div class="evento-info">
+										<h4>Inauguración Oficial</h4>
+										<p>Ceremonia de apertura con autoridades y artistas</p>
+										<span class="evento-lugar">🎪 Escenario Principal</span>
+									</div>
+								</div>
+								<div class="evento-item">
+									<span class="evento-hora">19:00</span>
+									<div class="evento-info">
+										<h4>Exposición de Arte Contemporáneo</h4>
+										<p>
+											Apertura de exposiciones de Yuki Tanaka e Isabella Rossi
+										</p>
+										<span class="evento-lugar">🎨 Pabellón de Arte</span>
+									</div>
+								</div>
+								<div class="evento-item">
+									<span class="evento-hora">21:00</span>
+									<div class="evento-info">
+										<h4>The Northern Lights</h4>
+										<p>Concierto de rock alternativo</p>
+										<span class="evento-lugar">🎵 Escenario Principal</span>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Día 2 -->
+						<article class="dia-programacion">
+							<h3>📅 Sábado 21 de Julio</h3>
+							<div class="eventos-dia">
+								<div class="evento-item">
+									<span class="evento-hora">17:00</span>
+									<div class="evento-info">
+										<h4>Proyección: Documental de Sofia Andersson</h4>
+										<p>Seguido de Q&A con la directora</p>
+										<span class="evento-lugar">🎬 Sala de Cine</span>
+									</div>
+								</div>
+								<div class="evento-item">
+									<span class="evento-hora">20:00</span>
+									<div class="evento-info">
+										<h4>Luna Morales</h4>
+										<p>Concierto de folklore electrónico</p>
+										<span class="evento-lugar">🎵 Escenario Principal</span>
+									</div>
+								</div>
+								<div class="evento-item">
+									<span class="evento-hora">22:30</span>
+									<div class="evento-info">
+										<h4>Fiesta Electrónica</h4>
+										<p>Sesión de varios DJs internacionales</p>
+										<span class="evento-lugar">🎧 Escenario Electrónico</span>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Día 3 -->
+						<article class="dia-programacion">
+							<h3>📅 Domingo 22 de Julio</h3>
+							<div class="eventos-dia">
+								<div class="evento-item">
+									<span class="evento-hora">16:00</span>
+									<div class="evento-info">
+										<h4>Proyección: "Mumbai Dreams" de Raj Kumar</h4>
+										<p>Película + Taller de cinematografía</p>
+										<span class="evento-lugar">🎬 Sala de Cine</span>
+									</div>
+								</div>
+								<div class="evento-item">
+									<span class="evento-hora">19:00</span>
+									<div class="evento-info">
+										<h4>Sahara Ensemble (adelanto)</h4>
+										<p>Pre-show acústico</p>
+										<span class="evento-lugar">🎵 Escenario Íntimo</span>
+									</div>
+								</div>
+								<div class="evento-item">
+									<span class="evento-hora">23:00</span>
+									<div class="evento-info">
+										<h4>DJ Kobayashi</h4>
+										<p>Set de música electrónica japonesa</p>
+										<span class="evento-lugar">🎧 Escenario Electrónico</span>
+									</div>
+								</div>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- Footer -->
+		<footer class="footer">
+			<div class="container">
+				<div class="footer-content">
+					<div class="footer-section">
+						<h4>GlobalFest 2026</h4>
+						<p>El festival cultural más importante del año</p>
+					</div>
+					<div class="footer-section">
+						<h4>Navegación</h4>
+						<ul>
+							<li><a href="index.html">Inicio</a></li>
+							<li><a href="artistas.html">Artistas</a></li>
+							<li><a href="viaje.html">Viaje</a></li>
+						</ul>
+					</div>
+
+					<div class="footer-section">
+						<h4>Síguenos</h4>
+						<div class="social-links">
+							<a href="#" aria-label="Facebook" target="_blank">
+								<img
+									src="img/icons/facebook.png"
+									alt="Facebook"
+									class="social-icon" />
+							</a>
+							<a href="#" aria-label="Instagram" target="_blank">
+								<img
+									src="img/icons/instagram.png"
+									alt="Instagram"
+									class="social-icon" />
+							</a>
+							<a href="#" aria-label="Twitter" target="_blank">
+								<img src="img/icons/x.png" alt="Twitter" class="social-icon" />
+							</a>
+							<a href="#" aria-label="YouTube" target="_blank">
+								<img
+									src="img/icons/youtube.png"
+									alt="YouTube"
+									class="social-icon" />
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="footer-bottom">
+					<p>&copy; 2026 GlobalFest. Todos los derechos reservados.</p>
+				</div>
+			</div>
+		</footer>
+
+		<!-- JavaScript -->
+		<script src="js/script.js"></script>
+	</body>
+</html>

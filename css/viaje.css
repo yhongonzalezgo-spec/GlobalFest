@@ -1,0 +1,845 @@
+/* ========== VARIABLES Y RESET ========== */
+:root {
+	--primary-color: #ff6b35;
+	--secondary-color: #f7931e;
+	--accent-color: #c1328e;
+	--dark-color: #1a1a2e;
+	--light-color: #f9f9f9;
+	--text-color: #333333;
+	--success-color: #4caf50;
+
+	--font-main: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+	--font-heading: "Arial Black", Arial, sans-serif;
+
+	--spacing-xs: 0.5rem;
+	--spacing-sm: 1rem;
+	--spacing-md: 2rem;
+	--spacing-lg: 3rem;
+	--spacing-xl: 4rem;
+
+	--shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+	--shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+	--shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--font-main);
+	color: var(--text-color);
+	line-height: 1.6;
+	background-color: var(--light-color);
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+ul {
+	list-style: none;
+}
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 var(--spacing-md);
+}
+
+/* ========== NAVEGACIÓN ========== */
+.navbar {
+	background: linear-gradient(135deg, var(--dark-color), #2e2e4d);
+	box-shadow: var(--shadow-md);
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+}
+
+.nav-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: var(--spacing-sm) var(--spacing-md);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.logo h1 {
+	color: var(--light-color);
+	font-size: 1.5rem;
+	font-family: var(--font-heading);
+}
+
+.nav-links {
+	display: flex;
+	gap: var(--spacing-md);
+}
+
+.nav-links a {
+	color: var(--light-color);
+	font-weight: 500;
+	padding: 0.5rem 1rem;
+	border-radius: 5px;
+	transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+	background-color: var(--primary-color);
+	transform: translateY(-2px);
+}
+
+.nav-links a.active {
+	background-color: var(--accent-color);
+}
+
+.menu-toggle {
+	display: none;
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 0.5rem;
+}
+
+.hamburger {
+	display: block;
+	width: 25px;
+	height: 3px;
+	background-color: var(--light-color);
+	position: relative;
+	transition: all 0.3s ease;
+}
+
+.hamburger::before,
+.hamburger::after {
+	content: "";
+	position: absolute;
+	width: 25px;
+	height: 3px;
+	background-color: var(--light-color);
+	transition: all 0.3s ease;
+}
+
+.hamburger::before {
+	top: -8px;
+}
+
+.hamburger::after {
+	top: 8px;
+}
+
+.menu-toggle.active .hamburger {
+	background-color: transparent;
+}
+
+.menu-toggle.active .hamburger::before {
+	top: 0;
+	transform: rotate(45deg);
+}
+
+.menu-toggle.active .hamburger::after {
+	top: 0;
+	transform: rotate(-45deg);
+}
+
+/* ========== HERO VIAJE ========== */
+.hero-viaje {
+	background: linear-gradient(
+		135deg,
+		var(--secondary-color),
+		var(--primary-color)
+	);
+	color: white;
+	text-align: center;
+	padding: var(--spacing-xl) var(--spacing-md);
+	min-height: 300px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.hero-viaje h2 {
+	font-size: 3rem;
+	font-family: var(--font-heading);
+	margin-bottom: var(--spacing-sm);
+}
+
+.hero-viaje p {
+	font-size: 1.3rem;
+}
+
+/* ========== INFORMACIÓN GENERAL ========== */
+.info-general {
+	padding: var(--spacing-lg) 0;
+	background-color: white;
+}
+
+.ubicacion-box {
+	max-width: 800px;
+	margin: 0 auto;
+	text-align: center;
+	background: linear-gradient(135deg, #f9f9f9, #e9e9e9);
+	padding: var(--spacing-md);
+	border-radius: 15px;
+	box-shadow: var(--shadow-md);
+}
+
+.ubicacion-box h3 {
+	font-size: 2rem;
+	color: var(--dark-color);
+	margin-bottom: var(--spacing-sm);
+}
+
+.ubicacion-box p {
+	font-size: 1.1rem;
+	margin-bottom: 0.5rem;
+}
+
+.mapa-container {
+	margin-top: var(--spacing-md);
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: var(--shadow-md);
+	background: linear-gradient(135deg, #ddd, #aaa);
+	height: 300px;
+}
+
+.mapa-container img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* ========== TRANSPORTE ========== */
+.transporte-section {
+	padding: var(--spacing-xl) 0;
+}
+
+.transporte-section h2 {
+	text-align: center;
+	font-size: 2.5rem;
+	color: var(--dark-color);
+	margin-bottom: var(--spacing-lg);
+}
+
+.transporte-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: var(--spacing-md);
+}
+
+.transporte-card {
+	background: white;
+	padding: var(--spacing-md);
+	border-radius: 15px;
+	box-shadow: var(--shadow-md);
+	transition: all 0.3s ease;
+}
+
+.transporte-card:hover {
+	transform: translateY(-5px);
+	box-shadow: var(--shadow-lg);
+}
+
+.transporte-icon {
+	font-size: 3rem;
+	text-align: center;
+	margin-bottom: var(--spacing-sm);
+}
+
+.transporte-card h3 {
+	color: var(--accent-color);
+	font-size: 1.5rem;
+	margin-bottom: var(--spacing-sm);
+	text-align: center;
+}
+
+.transporte-card p {
+	margin-bottom: var(--spacing-sm);
+	color: #666;
+}
+
+.transporte-card strong {
+	color: var(--dark-color);
+}
+
+.transporte-card ul {
+	margin-top: var(--spacing-sm);
+	padding-left: var(--spacing-sm);
+}
+
+.transporte-card ul li {
+	margin-bottom: 0.5rem;
+	padding-left: 1rem;
+	position: relative;
+}
+
+.transporte-card ul li::before {
+	content: "→";
+	position: absolute;
+	left: 0;
+	color: var(--primary-color);
+	font-weight: bold;
+}
+
+/* ========== ALOJAMIENTO ========== */
+.alojamiento-section {
+	padding: var(--spacing-xl) 0;
+	background-color: #f5f5f5;
+}
+
+.alojamiento-section h2 {
+	text-align: center;
+	font-size: 2.5rem;
+	color: var(--dark-color);
+	margin-bottom: var(--spacing-sm);
+}
+
+.section-intro {
+	text-align: center;
+	max-width: 800px;
+	margin: 0 auto var(--spacing-lg);
+	color: #666;
+	font-size: 1.1rem;
+}
+
+.hoteles-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: var(--spacing-md);
+	margin-bottom: var(--spacing-lg);
+}
+
+.hotel-card {
+	background: white;
+	border-radius: 15px;
+	overflow: hidden;
+	box-shadow: var(--shadow-md);
+	transition: all 0.3s ease;
+}
+
+.hotel-card:hover {
+	transform: translateY(-5px);
+	box-shadow: var(--shadow-lg);
+}
+
+.hotel-image {
+	width: 100%;
+	height: 200px;
+	overflow: hidden;
+	background: linear-gradient(135deg, #ddd, #aaa);
+}
+
+.hotel-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.3s ease;
+}
+
+.hotel-card:hover .hotel-image img {
+	transform: scale(1.1);
+}
+
+.hotel-info {
+	padding: var(--spacing-md);
+}
+
+.hotel-info h3 {
+	color: var(--dark-color);
+	font-size: 1.4rem;
+	margin-bottom: 0.5rem;
+}
+
+.hotel-info h4 {
+	color: var(--accent-color);
+	font-size: 1rem;
+	margin-bottom: 0.5rem;
+}
+
+.hotel-estrellas {
+	color: var(--secondary-color);
+	margin-bottom: var(--spacing-sm);
+}
+
+.hotel-info p {
+	color: #666;
+	margin-bottom: var(--spacing-sm);
+}
+
+.hotel-precio {
+	font-size: 1.3rem;
+	color: var(--primary-color);
+	font-weight: bold;
+	margin: var(--spacing-sm) 0;
+}
+
+.hotel-precio strong {
+	font-size: 1.5rem;
+}
+
+.hotel-distancia {
+	color: #888;
+	font-size: 0.95rem;
+	margin-bottom: var(--spacing-sm);
+}
+
+.btn-secondary,
+.btn-primary {
+	display: block;
+	width: 100%;
+	padding: 0.8rem;
+	border-radius: 25px;
+	font-weight: bold;
+	text-align: center;
+	transition: all 0.3s ease;
+	cursor: pointer;
+	border: none;
+}
+
+.btn-primary {
+	background: linear-gradient(
+		135deg,
+		var(--primary-color),
+		var(--accent-color)
+	);
+	color: white;
+}
+
+.btn-primary:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+	background: white;
+	color: var(--primary-color);
+	border: 2px solid var(--primary-color);
+}
+
+.btn-secondary:hover {
+	background: var(--primary-color);
+	color: white;
+}
+
+.alojamiento-extra {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: var(--spacing-md);
+	margin-top: var(--spacing-lg);
+}
+
+.alojamiento-box {
+	background: white;
+	padding: var(--spacing-md);
+	border-radius: 15px;
+	box-shadow: var(--shadow-md);
+	text-align: center;
+}
+
+.alojamiento-box h4 {
+	color: var(--accent-color);
+	font-size: 1.5rem;
+	margin-bottom: var(--spacing-sm);
+}
+
+.alojamiento-box strong {
+	color: var(--primary-color);
+	font-size: 1.2rem;
+}
+
+/* ========== VISADOS ========== */
+.visados-section {
+	padding: var(--spacing-xl) 0;
+}
+
+.visados-section h2 {
+	text-align: center;
+	font-size: 2.5rem;
+	color: var(--dark-color);
+	margin-bottom: var(--spacing-lg);
+}
+
+.visados-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: var(--spacing-md);
+	margin-bottom: var(--spacing-lg);
+}
+
+.visado-card {
+	background: white;
+	padding: var(--spacing-md);
+	border-radius: 15px;
+	box-shadow: var(--shadow-md);
+	border-left: 5px solid var(--primary-color);
+}
+
+.visado-card h3 {
+	color: var(--accent-color);
+	font-size: 1.4rem;
+	margin-bottom: var(--spacing-sm);
+}
+
+.visado-card p {
+	color: #666;
+	margin-bottom: var(--spacing-sm);
+}
+
+.visado-card ul {
+	margin-top: var(--spacing-sm);
+	padding-left: var(--spacing-sm);
+}
+
+.visado-card ul li {
+	margin-bottom: 0.5rem;
+	padding-left: 1rem;
+	position: relative;
+}
+
+.visado-card ul li::before {
+	content: "✓";
+	position: absolute;
+	left: 0;
+	color: var(--success-color);
+	font-weight: bold;
+}
+
+.visado-card a {
+	color: var(--primary-color);
+	text-decoration: underline;
+}
+
+.info-importante {
+	background: linear-gradient(135deg, #fff3cd, #ffe69c);
+	padding: var(--spacing-md);
+	border-radius: 15px;
+	border-left: 5px solid var(--secondary-color);
+}
+
+.info-importante h4 {
+	color: var(--dark-color);
+	margin-bottom: var(--spacing-sm);
+}
+
+.info-importante a {
+	color: var(--accent-color);
+	text-decoration: underline;
+}
+
+/* ========== PROMOCIONES ========== */
+.promociones-section {
+	padding: var(--spacing-xl) 0;
+	background-color: #f5f5f5;
+}
+
+.promociones-section h2 {
+	text-align: center;
+	font-size: 2.5rem;
+	color: var(--dark-color);
+	margin-bottom: var(--spacing-lg);
+}
+
+.promociones-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: var(--spacing-md);
+	margin-bottom: var(--spacing-lg);
+}
+
+.promo-card {
+	background: white;
+	padding: var(--spacing-md);
+	border-radius: 15px;
+	box-shadow: var(--shadow-md);
+	text-align: center;
+	position: relative;
+	transition: all 0.3s ease;
+}
+
+.promo-card:hover {
+	transform: translateY(-5px);
+	box-shadow: var(--shadow-lg);
+}
+
+.promo-badge {
+	position: absolute;
+	top: -10px;
+	right: 10px;
+	background: linear-gradient(
+		135deg,
+		var(--accent-color),
+		var(--primary-color)
+	);
+	color: white;
+	padding: 0.4rem 0.8rem;
+	border-radius: 15px;
+	font-size: 0.85rem;
+	font-weight: bold;
+}
+
+.promo-card h3 {
+	color: var(--dark-color);
+	font-size: 1.5rem;
+	margin-bottom: var(--spacing-sm);
+	margin-top: var(--spacing-sm);
+}
+
+.promo-card p {
+	color: #666;
+	margin-bottom: var(--spacing-sm);
+}
+
+.promo-precio {
+	font-size: 1.8rem;
+	color: var(--primary-color);
+	font-weight: bold;
+}
+
+.promo-precio del {
+	color: #999;
+	font-size: 1.2rem;
+	margin-right: 0.5rem;
+}
+
+.comprar-entradas {
+	text-align: center;
+	margin-top: var(--spacing-lg);
+}
+
+.btn-primary-large {
+	display: inline-block;
+	padding: 1.2rem 3rem;
+	background: linear-gradient(
+		135deg,
+		var(--primary-color),
+		var(--accent-color)
+	);
+	color: white;
+	border-radius: 50px;
+	font-size: 1.3rem;
+	font-weight: bold;
+	border: none;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	box-shadow: var(--shadow-md);
+}
+
+.btn-primary-large:hover {
+	transform: translateY(-3px);
+	box-shadow: var(--shadow-lg);
+}
+
+/* ========== CONSEJOS ========== */
+.consejos-section {
+	padding: var(--spacing-xl) 0;
+}
+
+.consejos-section h2 {
+	text-align: center;
+	font-size: 2.5rem;
+	color: var(--dark-color);
+	margin-bottom: var(--spacing-lg);
+}
+
+.consejos-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: var(--spacing-md);
+}
+
+.consejo-item {
+	background: white;
+	padding: var(--spacing-md);
+	border-radius: 15px;
+	box-shadow: var(--shadow-sm);
+	text-align: center;
+	transition: all 0.3s ease;
+}
+
+.consejo-item:hover {
+	box-shadow: var(--shadow-md);
+	transform: translateY(-3px);
+}
+
+.consejo-icon {
+	font-size: 2.5rem;
+	margin-bottom: var(--spacing-sm);
+}
+
+.consejo-item h4 {
+	color: var(--accent-color);
+	font-size: 1.2rem;
+	margin-bottom: var(--spacing-sm);
+}
+
+.consejo-item p {
+	color: #666;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+	background: linear-gradient(135deg, var(--dark-color), #2e2e4d);
+	color: var(--light-color);
+	padding: var(--spacing-lg) 0 var(--spacing-md);
+}
+
+.footer-content {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: var(--spacing-md);
+	margin-bottom: var(--spacing-md);
+}
+
+.footer-section h4 {
+	color: var(--secondary-color);
+	margin-bottom: var(--spacing-sm);
+}
+
+.footer-section ul {
+	margin-top: var(--spacing-sm);
+}
+
+.footer-section ul li {
+	margin-bottom: 0.5rem;
+}
+
+.footer-section ul li a {
+	color: var(--light-color);
+	transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+	color: var(--primary-color);
+}
+
+.social-links {
+	display: flex;
+	gap: var(--spacing-sm);
+	align-items: center;
+}
+
+.social-links a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background-color: rgba(255, 255, 255, 0.1);
+	transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+	background-color: var(--primary-color);
+	transform: translateY(-3px);
+}
+
+.social-links .social-icon {
+	width: 24px;
+	height: 24px;
+	object-fit: contain;
+}
+
+.footer-bottom {
+	border-top: 1px solid rgba(255, 255, 255, 0.1);
+	padding-top: var(--spacing-md);
+	text-align: center;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+	.hero-viaje h2 {
+		font-size: 2.5rem;
+	}
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+	.menu-toggle {
+		display: block;
+		z-index: 1001;
+	}
+
+	.nav-links {
+		position: fixed;
+		top: 0;
+		right: -100%;
+		width: 70%;
+		height: 100vh;
+		background: var(--dark-color);
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		gap: var(--spacing-md);
+		transition: right 0.3s ease;
+		box-shadow: var(--shadow-lg);
+	}
+
+	.nav-links.active {
+		right: 0;
+	}
+
+	.nav-links a {
+		font-size: 1.2rem;
+		width: 80%;
+		text-align: center;
+	}
+
+	.hero-viaje {
+		min-height: 250px;
+		padding: var(--spacing-lg) var(--spacing-sm);
+	}
+
+	.hero-viaje h2 {
+		font-size: 2rem;
+	}
+
+	.hero-viaje p {
+		font-size: 1.1rem;
+	}
+
+	.transporte-grid,
+	.hoteles-grid,
+	.visados-grid,
+	.promociones-grid,
+	.consejos-grid {
+		grid-template-columns: 1fr;
+	}
+
+	:root {
+		--spacing-xl: 2rem;
+		--spacing-lg: 2rem;
+	}
+
+	h2 {
+		font-size: 2rem !important;
+	}
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+	.hero-viaje h2 {
+		font-size: 1.8rem;
+	}
+
+	.btn-primary-large {
+		padding: 1rem 2rem;
+		font-size: 1.1rem;
+	}
+}

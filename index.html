@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="GlobalFest - Festival Cultural Internacional de música, cine y arte. Del 20 al 25 de julio 2026" />
+		<title>GlobalFest - Festival Cultural Internacional</title>
+		<link rel="stylesheet" href="css/index.css" />
+	</head>
+	<body>
+		<!-- Header y Navegación -->
+		<header>
+			<nav class="navbar">
+				<div class="nav-container">
+					<div class="logo">
+						<h1>🌍 GlobalFest</h1>
+					</div>
+
+					<!-- Botón menú hamburguesa para móviles -->
+					<button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+						<span class="hamburger"></span>
+					</button>
+
+					<!-- Enlaces de navegación -->
+					<ul class="nav-links">
+						<li><a href="index.html" data-page="index">Inicio</a></li>
+						<li>
+							<a href="artistas.html" data-page="artistas"
+								>Artistas y Programación</a
+							>
+						</li>
+						<li>
+							<a href="viaje.html" data-page="viaje">Viaje y Logística</a>
+						</li>
+					</ul>
+				</div>
+			</nav>
+		</header>
+
+		<main>
+			<!-- Hero Principal -->
+			<section class="hero">
+				<div class="hero-content">
+					<h2 class="hero-title">GlobalFest 2026</h2>
+					<p class="hero-subtitle">Festival Cultural Internacional</p>
+					<p class="hero-dates">📅 Del 20 al 25 de julio 2026</p>
+					<a href="#tickets" class="btn-primary">🎟️ Compra tus entradas</a>
+				</div>
+			</section>
+
+			<!-- Contador Regresivo -->
+			<section class="countdown-section">
+				<h3>El festival comienza en:</h3>
+				<div id="countdown" class="countdown">
+					<div class="countdown-item">
+						<span id="days" class="countdown-number">00</span>
+						<span class="countdown-label">Días</span>
+					</div>
+					<div class="countdown-item">
+						<span id="hours" class="countdown-number">00</span>
+						<span class="countdown-label">Horas</span>
+					</div>
+					<div class="countdown-item">
+						<span id="minutes" class="countdown-number">00</span>
+						<span class="countdown-label">Minutos</span>
+					</div>
+					<div class="countdown-item">
+						<span id="seconds" class="countdown-number">00</span>
+						<span class="countdown-label">Segundos</span>
+					</div>
+				</div>
+			</section>
+
+			<!-- Sobre el Festival -->
+			<section class="about-festival">
+				<div class="container">
+					<h2>Sobre GlobalFest</h2>
+					<p class="about-intro">
+						GlobalFest es el encuentro cultural más importante del año, donde
+						confluyen artistas de todo el mundo para celebrar la diversidad a
+						través de la música, el cine y el arte contemporáneo.
+					</p>
+
+					<div class="festival-categories">
+						<article class="category-card">
+							<div class="category-icon">🎵</div>
+							<h3>Música</h3>
+							<p>
+								Más de 50 artistas internacionales en 5 escenarios diferentes.
+								Desde rock hasta música electrónica y world music.
+							</p>
+						</article>
+
+						<article class="category-card">
+							<div class="category-icon">🎬</div>
+							<h3>Cine</h3>
+							<p>
+								Proyecciones de películas premiadas, documentales exclusivos y
+								encuentros con directores reconocidos mundialmente.
+							</p>
+						</article>
+
+						<article class="category-card">
+							<div class="category-icon">🎨</div>
+							<h3>Arte</h3>
+							<p>
+								Exposiciones de arte contemporáneo, instalaciones interactivas y
+								talleres con artistas visuales de renombre.
+							</p>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<!-- Galería -->
+			<section class="gallery-section">
+				<div class="container">
+					<h2>Revive GlobalFest 2024</h2>
+					<div class="gallery">
+						<div class="gallery-item">
+							<img
+								src="img/galeria/gallery1.jpeg"
+								alt="Festival GlobalFest 2024 - Escenario principal" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="img/galeria/gallery2.jpeg"
+								alt="Festival GlobalFest 2024 - Público disfrutando" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="img/galeria/gallery3.jpeg"
+								alt="Festival GlobalFest 2024 - Instalación de arte" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="img/galeria/gallery4.jpeg"
+								alt="Festival GlobalFest 2024 - Proyección de cine" />
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Sección de Entradas -->
+			<section id="tickets" class="tickets-section">
+				<div class="container">
+					<h2>Entradas</h2>
+					<div class="tickets-grid">
+						<article class="ticket-card">
+							<h3>Pase General</h3>
+							<p class="ticket-price">€89</p>
+							<ul class="ticket-features">
+								<li>✓ Acceso a todos los escenarios</li>
+								<li>✓ Válido para 1 día</li>
+								<li>✓ Áreas comunes</li>
+							</ul>
+							<button class="btn-secondary">Comprar</button>
+						</article>
+
+						<article class="ticket-card featured">
+							<span class="badge">Más vendido</span>
+							<h3>Pase Completo</h3>
+							<p class="ticket-price">€399</p>
+							<ul class="ticket-features">
+								<li>✓ Acceso 6 días completos</li>
+								<li>✓ Todos los escenarios</li>
+								<li>✓ Zona VIP</li>
+								<li>✓ Meet & Greet con artistas</li>
+							</ul>
+							<button class="btn-primary">Comprar</button>
+						</article>
+
+						<article class="ticket-card">
+							<h3>Pase Premium</h3>
+							<p class="ticket-price">€799</p>
+							<ul class="ticket-features">
+								<li>✓ Todo lo del Pase Completo</li>
+								<li>✓ Catering exclusivo</li>
+								<li>✓ Acceso backstage</li>
+								<li>✓ Estacionamiento VIP</li>
+							</ul>
+							<button class="btn-secondary">Comprar</button>
+						</article>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- Footer -->
+		<footer class="footer">
+			<div class="container">
+				<div class="footer-content">
+					<div class="footer-section">
+						<h4>GlobalFest 2026</h4>
+						<p>El festival cultural más importante del año</p>
+					</div>
+					<div class="footer-section">
+						<h4>Navegación</h4>
+						<ul>
+							<li><a href="index.html">Inicio</a></li>
+							<li><a href="artistas.html">Artistas</a></li>
+							<li><a href="viaje.html">Viaje</a></li>
+						</ul>
+					</div>
+
+					<div class="footer-section">
+						<h4>Síguenos</h4>
+						<div class="social-links">
+							<a href="#" aria-label="Facebook" target="_blank">
+								<img
+									src="img/icons/facebook.png"
+									alt="Facebook"
+									class="social-icon" />
+							</a>
+							<a href="#" aria-label="Instagram" target="_blank">
+								<img
+									src="img/icons/instagram.png"
+									alt="Instagram"
+									class="social-icon" />
+							</a>
+							<a href="#" aria-label="Twitter" target="_blank">
+								<img src="img/icons/x.png" alt="Twitter" class="social-icon" />
+							</a>
+							<a href="#" aria-label="YouTube" target="_blank">
+								<img
+									src="img/icons/youtube.png"
+									alt="YouTube"
+									class="social-icon" />
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="footer-bottom">
+					<p>&copy; 2026 GlobalFest. Todos los derechos reservados.</p>
+				</div>
+			</div>
+		</footer>
+
+		<!-- JavaScript -->
+		<script src="js/script.js"></script>
+	</body>
+</html>
